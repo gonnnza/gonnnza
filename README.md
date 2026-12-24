@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="dango.gif" alt="Dango" />
+</p>
+
 Hi, i am Gonzalo!
 
 ```toml
