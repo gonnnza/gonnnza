@@ -1,8 +1,7 @@
-<p align="center">
-  <img src="dango.gif" alt="Dango" />
-</p>
+# Hi, i'm Gonzalo!
 
-Hi, i am Gonzalo!
+<p align="center">
+</p>
 
 ```toml
 name = "gonnnza"
